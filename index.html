@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090912">
+    <meta name="description" content="A birthday tribute made with love for Gulammustufa Bhai, from his little brother Abdulkadir.">
+    <title>For Gulammustufa Bhai — With Love, Abdulkadir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas class="sky-canvas" id="sky-canvas" aria-hidden="true"></canvas>
+    <canvas class="confetti-canvas" id="confetti-canvas" aria-hidden="true"></canvas>
+    <div class="page-grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <main>
+      <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-orbit orbit-one" aria-hidden="true"></div>
+        <div class="welcome-orbit orbit-two" aria-hidden="true"></div>
+        <div class="welcome-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span>A little something, just for you<span class="eyebrow-line"></span></div>
+          <p class="welcome-prelude">Someone truly special<br>deserves something special<span class="ellipsis">...</span></p>
+          <div class="welcome-divider"><span></span><i>✦</i><span></span></div>
+          <h1 id="welcome-title">Happy Birthday,<br><em>Gulammustufa!</em></h1>
+          <div class="cake-scene" aria-label="A birthday cake with glowing candles">
+            <div class="cake-spark cake-spark-one">✦</div>
+            <div class="cake-spark cake-spark-two">✧</div>
+            <div class="cake">
+              <div class="candle candle-one"><span class="flame"></span></div>
+              <div class="candle candle-two"><span class="flame"></span></div>
+              <div class="candle candle-three"><span class="flame"></span></div>
+              <div class="cake-top"></div>
+              <div class="cake-body"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="cake-bottom"></div>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+          <button class="surprise-button" id="surprise-button" type="button">
+            <span>Open Your Surprise</span><span class="button-heart" aria-hidden="true">♥</span>
+          </button>
+          <p class="welcome-note">Made with all my heart, for the best big brother</p>
+        </div>
+        <div class="welcome-bottom"><span>SCROLLING ISN'T REQUIRED</span><span class="welcome-bottom-star">✦</span><span>JUST OPEN YOUR HEART</span></div>
+      </section>
+
+      <div class="experience" id="experience" aria-hidden="true">
+        <header class="site-header">
+          <a class="wordmark" href="#home" aria-label="Back to the beginning"><span class="wordmark-star">✳</span> A GIFT FOR BHAI</a>
+          <a class="header-note" href="#thank-you">A little love, written down <span>↘</span></a>
+        </header>
+
+        <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+          <div class="hero-ornament ornament-left" aria-hidden="true">✦</div>
+          <div class="hero-ornament ornament-right" aria-hidden="true">✧</div>
+          <span class="hero-balloon balloon-left" aria-hidden="true"><i></i></span>
+          <span class="hero-balloon balloon-right" aria-hidden="true"><i></i></span>
+          <span class="floating-heart heart-left" aria-hidden="true">♥</span>
+          <span class="floating-heart heart-right" aria-hidden="true">♥</span>
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span class="eyebrow-line"></span>Today is all about you<span class="eyebrow-line"></span></div>
+            <p class="hero-kicker">To my first hero, my forever guide</p>
+            <h2 id="hero-title">Happiest Birthday,<br><em>Gulammustufa Bhai!</em><span class="title-heart">♥</span></h2>
+            <p class="hero-description">To the person who has always been there, guided me, supported me, and helped me become who I am today. Today is all about celebrating you.</p>
+            <a class="text-link" href="#thank-you">A few words from your little brother <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-seal reveal" aria-hidden="true">
+            <div class="seal-ring"></div>
+            <div class="seal-inner"><span>MADE</span><span class="seal-heart">♥</span><span>WITH LOVE</span></div>
+          </div>
+          <div class="hero-footer"><span>FOR THE BROTHER WHO SHOWED ME THE WAY</span><span>01 — A CELEBRATION</span></div>
+        </section>
+
+        <section class="thank-you section-shell" id="thank-you" aria-labelledby="thank-title">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Things I carry with me<span class="eyebrow-line"></span></p>
+            <h2 id="thank-title">A Little Thank You<br><em>From Your Little Brother</em></h2>
+            <p class="section-intro">Some things are too important to leave unsaid. These are a few of the many reasons I’m grateful for you.</p>
+          </div>
+          <div class="gratitude-list">
+            <article class="gratitude-card reveal" data-card>
+              <div class="card-number">01 <span>— ALWAYS THERE</span></div>
+              <div class="card-content">
+                <span class="card-icon" aria-hidden="true">⌁</span>
+                <h3>Always There<br>For Me</h3>
+                <div class="card-copy">
+                  <p>Thank you for always coming to pick me up whenever I came back home, even when it was late at night or in the middle of the night.</p>
+                  <p>No matter how late it was, I always knew I had someone who would come for me.</p>
+                  <p>These might seem like small things, but they mean more to me than I can ever explain. Thank you for always being there.</p>
+                </div>
+              </div>
+              <span class="card-corner" aria-hidden="true">✳</span>
+            </article>
+            <article class="gratitude-card reveal" data-card>
+              <div class="card-number">02 <span>— EVERY STEP</span></div>
+              <div class="card-content">
+                <span class="card-icon" aria-hidden="true">↗</span>
+                <h3>Helping Me Become<br>Who I Am</h3>
+                <div class="card-copy">
+                  <p>Thank you for helping me reach wherever I am today.</p>
+                  <p>From choosing Science in school to deciding on my degree, selecting my college, and guiding me through so many important decisions in life, you have been there at every step.</p>
+                  <p>So many decisions that shaped my future became easier because I had your guidance and support.</p>
+                  <p>Whatever I have achieved so far, you have played a special part in it.</p>
+                  <p>I genuinely wouldn't be where I am today without your support.</p>
+                </div>
+              </div>
+              <span class="card-corner" aria-hidden="true">✳</span>
+            </article>
+            <article class="gratitude-card reveal" data-card>
+              <div class="card-number">03 <span>— NEVER UNNOTICED</span></div>
+              <div class="card-content">
+                <span class="card-icon" aria-hidden="true">♡</span>
+                <h3>Beyond<br>Words</h3>
+                <div class="card-copy">
+                  <p>Sometimes I may not express it enough, and I may not say it every day, but I notice everything you do for me.</p>
+                  <p>Your time, efforts, sacrifices, guidance, and constant support never go unnoticed.</p>
+                  <p>I hope you know how much I appreciate having you as my elder brother.</p>
+                </div>
+              </div>
+              <span class="card-corner" aria-hidden="true">✳</span>
+            </article>
+          </div>
+          <div class="section-endnote reveal"><span>AND THERE'S SO MUCH MORE</span><span>✦</span><span>THAN I COULD FIT ON ONE PAGE</span></div>
+        </section>
+
+        <section class="letter-section section-shell" id="letter" aria-labelledby="letter-title">
+          <div class="letter-side reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>From my heart to yours<span class="eyebrow-line"></span></p>
+            <h2 id="letter-title">A note I should<br>have written <em>sooner.</em></h2>
+            <p class="letter-caption">No occasion could be big enough to say all of this. But your birthday feels like the perfect place to start.</p>
+            <span class="letter-flower" aria-hidden="true">✳</span>
+          </div>
+          <article class="letter-card reveal">
+            <div class="letter-topline"><span>FOR MY BIG BROTHER</span><span>WITH LOVE, ALWAYS</span></div>
+            <div class="letter-body">
+              <p class="letter-dear">Dear Bhai,</p>
+              <p>I don't think I say this often enough, but I am genuinely grateful to have you in my life.</p>
+              <p>From the smallest things, like coming to pick me up in the middle of the night, to the biggest things, like helping me make decisions about my education and future, you have always supported me.</p>
+              <p>As I continue growing, learning, and working towards my dreams, I hope I can make you proud too.</p>
+              <p>Thank you for being more than just an elder brother. Thank you for being my guide, my support system, and someone I can always count on.</p>
+              <p>May Allah bless you with endless happiness, good health, success, barakah, and everything your heart wishes for.</p>
+              <p>You deserve all the happiness in the world.</p>
+              <p class="letter-signoff">Love you, Bhai! <span>♥</span></p>
+            </div>
+            <div class="letter-bottomline"><span>ALWAYS IN YOUR CORNER</span><span>✦</span></div>
+          </article>
+        </section>
+
+        <section class="finale section-shell" id="finale" aria-labelledby="final-title">
+          <canvas class="fireworks-canvas" id="fireworks-canvas" aria-hidden="true"></canvas>
+          <div class="finale-content">
+            <div class="eyebrow reveal"><span class="eyebrow-line"></span>One last thing, before you go<span class="eyebrow-line"></span></div>
+            <div class="final-cake reveal" aria-hidden="true">
+              <span class="final-candle candle-a"><i></i></span>
+              <span class="final-candle candle-b"><i></i></span>
+              <span class="final-candle candle-c"><i></i></span>
+              <div class="final-cake-top"></div>
+              <div class="final-cake-body"><span>✦</span><span>♥</span><span>✦</span></div>
+              <div class="final-cake-base"></div>
+              <div class="final-cake-plate"></div>
+            </div>
+            <h2 id="final-title" class="reveal">Happiest Birthday,<br><em>Gulammustufa!</em></h2>
+            <div class="final-rule reveal"><span></span><i>✦</i><span></span></div>
+            <p class="final-with-love reveal">With lots of love, respect, and gratitude,</p>
+            <p class="signature reveal">Your Little Brother &amp;<br>Future Engineer,<br><span>Abdulkadir <b>♥</b></span></p>
+            <p class="forever-line reveal">Forever grateful. Forever proud to call you my brother.</p>
+            <div class="finale-stars" aria-hidden="true">✧　✦　　　　✧　　✦</div>
+          </div>
+          <footer class="site-footer"><span>MADE WITH LOVE, JUST FOR YOU</span><a href="#home">BACK TO THE BEGINNING ↑</a><span>ABDULKADIR · ♥</span></footer>
+        </section>
+      </div>
+    </main>
+
+    <div class="floating-controls" id="floating-controls" aria-label="Page controls">
+      <button class="icon-button music-button" id="music-toggle" type="button" aria-label="Turn birthday music on" aria-pressed="false">
+        <svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <span class="music-state">Music off</span>
+      </button>
+      <button class="icon-button back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
+      </button>
+    </div>
+    <div class="sr-only" id="experience-announcement" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
